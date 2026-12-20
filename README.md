@@ -2,16 +2,6 @@
 Here are some miscellaneous class projects that I am too proud of to get rid of.
 # Projects Featured
 
-## 🔐 TIMELINER ␛
-
-<img width="600" alt="Escape Room Thumbnail" src="Escape Room Concept/thumbnail.jpg" />
-
-TimeLiner is an in-depth escape room experience concept I designed with a Post-Modern theme. Not quite a coding project but I wanted to include it because I'm still quite proud of it!<br>
-I was somewhat inspired by the Disneyland discussion from our textbook and when we talked about it in class, a place that somewhat resembles reality but in a clearly idealized, fake, or "hyperreal" way. At the same time, I wanted to tie in our discussions on how the big events of our lives happen throughout history, and how much our experience of it has changed with technology evolving and media becoming a big part of how we experience things.
-
-I had lots of fun working on this project! I love escape rooms and themed entertainment, so it was fun dabbling in creating a condensed world of my own inspired by the textbook.
-<br><br>
-
 ## 📱 JamMates 📱
 A mobile application designed to make music discovery more personal, fun, and community driven. Whether you’re looking to get out of a playlist rut or share your current music obsessions, JamMates is your gateway to exploring tunes that fit your mood and style!
 
@@ -59,6 +49,17 @@ Click Build > Rebuild Project
 Connect an Android phone or use an emulator
 
 Click the green ▶️ play button in Android Studio
+<br><br>
+
+## 🔐 TIMELINER ␛
+
+<img width="600" alt="Escape Room Thumbnail" src="Escape Room Concept/thumbnail.jpg" />
+
+TimeLiner is an in-depth escape room experience concept I designed with a Post-Modern theme. Not quite a coding project but I wanted to include it because I'm still quite proud of it!<br>
+I was somewhat inspired by the Disneyland discussion from our textbook and when we talked about it in class, a place that somewhat resembles reality but in a clearly idealized, fake, or "hyperreal" way. At the same time, I wanted to tie in our discussions on how the big events of our lives happen throughout history, and how much our experience of it has changed with technology evolving and media becoming a big part of how we experience things.
+
+I had lots of fun working on this project! I love escape rooms and themed entertainment, so it was fun dabbling in creating a condensed world of my own inspired by the textbook.
+
 <br><br>
 
 ## 📼 Blockbuster Sort 📼
