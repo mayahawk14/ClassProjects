@@ -2,6 +2,13 @@
 Here are some miscellaneous class projects that I am too proud of to get rid of.
 # Projects Featured
 
+## 🔐 TIMELINER ␛
+
+<img width="500" height="174" alt="Screenshot 2026-03-03 at 5 50 32 PM" src="https://github.com/user-attachments/assets/c33433f7-8c20-4714-b963-244b447ef5db" />
+
+TimeLiner is an in-depth escape room experience concept I designed with a Post-Modern theme. I was somewhat inspired by the Disneyland discussion from our textbook and when we talked about it in class, a place that somewhat resembles reality but in a clearly idealized, fake, or "hyperreal" way. At the same time, I wanted to tie in our discussions on how the big events of our lives happen throughout history, and how much our experience of it has changed with technology evolving and media becoming a big part of how we experience things.
+
+I had lots of fun working on this project! I love escape rooms and themed entertainment, so it was fun dabbling in creating a condensed world of my own inspired by the textbook.
 
 ## 📱 JamMates 📱
 A mobile application designed to make music discovery more personal, fun, and community driven. Whether you’re looking to get out of a playlist rut or share your current music obsessions, JamMates is your gateway to exploring tunes that fit your mood and style!
