@@ -76,7 +76,7 @@ ANOTHER data management/calculation system that uses an employee's ID to input a
 ### Tools Used
 -   **C++** 
 -   **IntelliJ IDE**
-Example Output:<br>
+<br>Example Output:<br>
 <img width="363" height="572" alt="Screenshot 2026-03-03 at 5 35 00 PM" src="https://github.com/user-attachments/assets/82b01abb-266e-40b8-9478-df6541e0661d" />
 
 
