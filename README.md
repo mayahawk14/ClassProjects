@@ -4,11 +4,13 @@ Here are some miscellaneous class projects that I am too proud of to get rid of.
 
 ## 🔐 TIMELINER ␛
 
-<img width="500" height="174" alt="Screenshot 2026-03-03 at 5 50 32 PM" src="https://github.com/user-attachments/assets/c33433f7-8c20-4714-b963-244b447ef5db" />
+<img width="600" alt="Escape Room Thumbnail" src="Escape Room Concept/thumbnail.jpg" />
 
-TimeLiner is an in-depth escape room experience concept I designed with a Post-Modern theme. I was somewhat inspired by the Disneyland discussion from our textbook and when we talked about it in class, a place that somewhat resembles reality but in a clearly idealized, fake, or "hyperreal" way. At the same time, I wanted to tie in our discussions on how the big events of our lives happen throughout history, and how much our experience of it has changed with technology evolving and media becoming a big part of how we experience things.
+TimeLiner is an in-depth escape room experience concept I designed with a Post-Modern theme. Not quite a coding project but I wanted to include it because I'm still quite proud of it!<br>
+I was somewhat inspired by the Disneyland discussion from our textbook and when we talked about it in class, a place that somewhat resembles reality but in a clearly idealized, fake, or "hyperreal" way. At the same time, I wanted to tie in our discussions on how the big events of our lives happen throughout history, and how much our experience of it has changed with technology evolving and media becoming a big part of how we experience things.
 
 I had lots of fun working on this project! I love escape rooms and themed entertainment, so it was fun dabbling in creating a condensed world of my own inspired by the textbook.
+<br><br>
 
 ## 📱 JamMates 📱
 A mobile application designed to make music discovery more personal, fun, and community driven. Whether you’re looking to get out of a playlist rut or share your current music obsessions, JamMates is your gateway to exploring tunes that fit your mood and style!
@@ -57,8 +59,7 @@ Click Build > Rebuild Project
 Connect an Android phone or use an emulator
 
 Click the green ▶️ play button in Android Studio
-
-
+<br><br>
 
 ## 📼 Blockbuster Sort 📼
 A data management system I created to organize a txt/csv file full of different media types such as movies, tv shows, albums, etc. I very much enjoy optimizing organization, so this project was fun and easy for me. I also am a media person so I appreciated getting to work with familiar titles.
@@ -69,7 +70,7 @@ A data management system I created to organize a txt/csv file full of different 
 
 Example Output:<br>
 <img width="500" height="174" alt="Screenshot 2026-03-03 at 5 50 32 PM" src="https://github.com/user-attachments/assets/c33433f7-8c20-4714-b963-244b447ef5db" />
-
+<br><br>
 
 ## 👾🛸 United Federation Of Planets 🛸👾
 Another data management system that reads csv files with information on Starships such as name, registry, star class, and crew members and allows you to create a fleet of ships and print the organized information neatly. Again, the Star Trek theme pretty much kept me from falling asleep.
@@ -77,7 +78,7 @@ Another data management system that reads csv files with information on Starship
 -   **Java** 
 -   **Ecplipse IDE**
 -   **CSV/TXT files**
-
+<br><br>
 ## 💸 Payroll Database 💸
 ANOTHER data management/calculation system that uses an employee's ID to input and track the individual pay rate, amount of hours worked, and calculates the wages for each employee.
 ### Tools Used
